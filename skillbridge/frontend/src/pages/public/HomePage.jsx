@@ -5,8 +5,8 @@ import SkillCard from '../../components/cards/SkillCard';
 import UserCard from '../../components/cards/UserCard';
 import LoadingSkeleton from '../../components/common/LoadingSkeleton';
 import {
-  ArrowRight, Search, CheckCircle2, Users, BookOpen, Calendar,
-  Star, Shield, Zap, TrendingUp, GraduationCap, Video, Award,
+  ArrowRight, Search, CheckCircle2, Users, BookOpen,
+  Star, Shield, Zap, GraduationCap, Video, Award,
   ArrowRightLeft, MessageSquare, Globe, ChevronDown, ChevronUp, Play
 } from 'lucide-react';
 
