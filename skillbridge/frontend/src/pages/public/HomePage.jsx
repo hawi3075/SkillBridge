@@ -330,7 +330,7 @@ export const HomePage = () => {
               </div>
             </div>
 
-            {/* Card 2: Real Opportunities */}
+        
             <div className="col-12 col-sm-6 col-lg-3">
               <div className="bg-white p-3 px-4 rounded-4 shadow-sm border d-flex align-items-center gap-3 h-100 hover-lift">
                 <div
