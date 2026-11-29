@@ -314,7 +314,7 @@ export const HomePage = () => {
       <section className="position-relative" style={{ zIndex: 4, marginTop: '-36px' }}>
         <div className="container">
           <div className="row g-3">
-            {/* Card 1: Expert-Led Courses */}
+            
             <div className="col-12 col-sm-6 col-lg-3">
               <div className="bg-white p-3 px-4 rounded-4 shadow-sm border d-flex align-items-center gap-3 h-100 hover-lift">
                 <div
