@@ -126,7 +126,7 @@ export const HomePage = () => {
                 <span>🚀 Learn • Practice • Grow</span>
               </div>
 
-              {/* Headline with Yellow Brush Underline */}
+          
               <h1
                 className="fw-extrabold text-dark mb-3"
                 style={{
