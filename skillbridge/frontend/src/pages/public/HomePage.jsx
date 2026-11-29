@@ -289,7 +289,7 @@ export const HomePage = () => {
                   </div>
                 </div>
 
-                {/* Floating Decorative Typography (Bottom Right) */}
+                
                 <div
                   className="position-absolute text-white d-none d-sm-block text-end"
                   style={{
