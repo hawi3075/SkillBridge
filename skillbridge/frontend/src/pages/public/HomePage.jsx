@@ -310,7 +310,7 @@ export const HomePage = () => {
         </div>
       </section>
 
-      {/* 2. Docked 4 Feature Cards Ribbon (Directly below Hero) */}
+      
       <section className="position-relative" style={{ zIndex: 4, marginTop: '-36px' }}>
         <div className="container">
           <div className="row g-3">
