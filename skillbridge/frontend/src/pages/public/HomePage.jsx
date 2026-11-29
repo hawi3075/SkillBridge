@@ -268,7 +268,7 @@ export const HomePage = () => {
                   </div>
                 </div>
 
-                {/* Floating Card 2: 4.8/5 User Rating (Top Right) */}
+                
                 <div
                   className="position-absolute d-flex align-items-center gap-3 bg-white p-2 px-3 rounded-4 shadow-lg border animate-float-delayed"
                   style={{
