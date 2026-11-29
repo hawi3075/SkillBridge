@@ -235,7 +235,7 @@ export const HomePage = () => {
                     className="w-100 d-block"
                     style={{ height: '400px', objectFit: 'cover', objectPosition: 'center 25%' }}
                   />
-                  {/* Subtle Vignette Gradient Overlay */}
+                  
                   <div
                     className="position-absolute inset-0 w-100 h-100"
                     style={{
