@@ -435,9 +435,7 @@ export const HomePage = () => {
         </div>
       </section>
 
-      {/* ══════════════════════════════════════════════════════
-          CTA BANNER
-      ══════════════════════════════════════════════════════ */}
+      
       <section className="hp-cta-banner">
         <div className="hp-cta-orb hp-cta-orb-1" aria-hidden="true" />
         <div className="hp-cta-orb hp-cta-orb-2" aria-hidden="true" />
