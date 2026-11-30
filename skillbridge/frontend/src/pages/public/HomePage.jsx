@@ -238,11 +238,9 @@ export const HomePage = () => {
           </div>
         </div>
       </section>
-
-      {/* ══════════════════════════════════════════════════════
-          HOW IT WORKS
-      ══════════════════════════════════════════════════════ */}
+═ */}
       <section className="hp-section hp-section-light">
+      
         <div className="container">
           <div className="hp-section-label">How It Works</div>
           <h2 className="hp-section-title">Three steps to your next skill</h2>
