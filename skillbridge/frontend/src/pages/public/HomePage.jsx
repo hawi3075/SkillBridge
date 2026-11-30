@@ -135,7 +135,7 @@ export const HomePage = () => {
                 SkillBridge connects you with learners who have exactly what you need — and need exactly what you have. No money, just knowledge.
               </p>
 
-              {/* search bar */}
+              
               <form
                 className="hp-search"
                 onSubmit={e => { e.preventDefault(); if (searchQuery.trim()) window.location.href = `/skills?search=${encodeURIComponent(searchQuery)}`; }}
