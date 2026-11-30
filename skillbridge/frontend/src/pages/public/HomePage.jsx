@@ -346,9 +346,7 @@ export const HomePage = () => {
         </div>
       </section>
 
-      {/* ══════════════════════════════════════════════════════
-          TESTIMONIALS
-      ══════════════════════════════════════════════════════ */}
+      
       <section className="hp-section hp-section-white">
         <div className="container">
           <div className="text-center mb-5">
