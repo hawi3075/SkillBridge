@@ -377,9 +377,7 @@ export const HomePage = () => {
         </div>
       </section>
 
-      {/* ══════════════════════════════════════════════════════
-          WHY SKILLBRIDGE — feature grid
-      ══════════════════════════════════════════════════════ */}
+      
       <section className="hp-section hp-section-light">
         <div className="container">
           <div className="text-center mb-5">
