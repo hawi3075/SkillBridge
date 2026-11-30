@@ -105,9 +105,7 @@ export const HomePage = () => {
   return (
     <div className="hp-root">
 
-      {/* ══════════════════════════════════════════════════════
-          HERO — dark gradient
-      ══════════════════════════════════════════════════════ */}
+      
       <section className="hp-hero">
         {/* grid lines bg */}
         <div className="hp-hero-grid" aria-hidden="true" />
