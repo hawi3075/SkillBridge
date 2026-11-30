@@ -171,7 +171,7 @@ export const HomePage = () => {
               </div>
             </div>
 
-            {/* right — bento cards */}
+            
             <div className="col-lg-6">
               <div className="hp-hero-bento">
 
