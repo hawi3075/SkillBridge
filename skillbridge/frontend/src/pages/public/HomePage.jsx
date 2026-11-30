@@ -120,7 +120,7 @@ export const HomePage = () => {
 
             {/* left */}
             <div className="col-lg-6">
-              {/* eyebrow */}
+              
               <div className="hp-eyebrow">
                 <span className="hp-eyebrow-dot" />
                 Peer-to-Peer Skill Exchange Platform
