@@ -322,9 +322,7 @@ export const HomePage = () => {
         </div>
       </section>
 
-      {/* ══════════════════════════════════════════════════════
-          TRENDING SKILLS
-      ══════════════════════════════════════════════════════ */}
+      
       <section className="hp-section hp-section-light">
         <div className="container">
           <div className="d-flex flex-wrap justify-content-between align-items-end mb-4">
