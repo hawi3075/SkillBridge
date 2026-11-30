@@ -187,7 +187,7 @@ export const HomePage = () => {
                   </div>
                 </div>
 
-                {/* stat card */}
+                
                 <div className="hp-bento-stat">
                   <div className="hp-bento-stat-value">1,420</div>
                   <div className="hp-bento-stat-label">Live exchanges <br/>happening now</div>
