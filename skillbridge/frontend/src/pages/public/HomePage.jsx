@@ -238,7 +238,7 @@ export const HomePage = () => {
           </div>
         </div>
       </section>
-═ */}
+
       <section className="hp-section hp-section-light">
       
         <div className="container">
