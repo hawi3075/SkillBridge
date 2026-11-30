@@ -77,7 +77,7 @@ const FAQS = [
   { q: 'How do I know the person is legit?', a: 'Reviews are only unlocked after a verified completed exchange, so every rating is earned. Active moderation keeps the community safe.' },
 ];
 
-/* ─── component ───────────────────────────────────────────────────── */
+
 export const HomePage = () => {
   const [categories, setCategories]       = useState([]);
   const [featuredMentors, setFeaturedMentors] = useState([]);
