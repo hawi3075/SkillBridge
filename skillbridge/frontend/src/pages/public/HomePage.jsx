@@ -175,7 +175,7 @@ export const HomePage = () => {
             <div className="col-lg-6">
               <div className="hp-hero-bento">
 
-                {/* main photo card */}
+                
                 <div className="hp-bento-photo">
                   <img
                     src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80"
