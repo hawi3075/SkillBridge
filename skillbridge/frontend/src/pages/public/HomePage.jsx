@@ -409,9 +409,7 @@ export const HomePage = () => {
         </div>
       </section>
 
-      {/* ══════════════════════════════════════════════════════
-          FAQ
-      ══════════════════════════════════════════════════════ */}
+      
       <section className="hp-section hp-section-white">
         <div className="container" style={{ maxWidth: 760 }}>
           <div className="text-center mb-5">
