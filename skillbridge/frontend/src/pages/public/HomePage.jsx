@@ -10,7 +10,7 @@ import {
   ArrowRightLeft, MessageSquare, Globe, ChevronDown, ChevronUp, Play
 } from 'lucide-react';
 
-/* ─── static data ─────────────────────────────────────────────────── */
+
 const STATS = [
   { value: '24K+',  label: 'Active Learners',    color: '#60A5FA' },
   { value: '1,420', label: 'Live Exchanges',      color: '#34D399' },
